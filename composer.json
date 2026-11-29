@@ -26,6 +26,9 @@
         "php": "^8.3",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/gatehouse": "<1.5"
+    },
     "suggest": {
         "flarum/messages": "Sends the welcome as one of Flarum's private messages.",
         "ernestdefoe/parley": "Sends the welcome as a Parley chat message instead.",
@@ -49,13 +52,17 @@
                 "name": "fas fa-hand",
                 "backgroundColor": "#d97706",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "ernestdefoe/gatehouse"
+            ]
         }
     },
     "config": {
         "sort-packages": true
     },
     "require-dev": {
+        "ernestdefoe/gatehouse": "^1.5",
         "ernestdefoe/parley": "^1.0",
         "flarum/messages": "^2.0",
         "flarum/phpstan": "^2.0",

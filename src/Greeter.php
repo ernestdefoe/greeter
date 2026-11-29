@@ -67,7 +67,23 @@ class Greeter
         return (bool) $this->setting('enabled')
             && $user->getAttribute('greeter_welcomed_at') === null
             && $user->is_email_confirmed
-            && ! in_array($user->getAttribute('gatehouse_status'), ['pending', 'declined'], true);
+            && ! $this->heldByGatehouse($user);
+    }
+
+    /**
+     * Whether Gatehouse is still holding this member, or declined them.
+     *
+     * 🚨 Asked through Gatehouse's Standing (one cached lookup per member),
+     * never a column on `users`: Gatehouse 1.5 keeps its queue in its own
+     * table, and the old `users.gatehouse_status` reads null for everyone.
+     */
+    private function heldByGatehouse(User $user): bool
+    {
+        if (! $this->extensions->isEnabled('ernestdefoe-gatehouse') || ! class_exists(\Ernestdefoe\Gatehouse\Standing::class)) {
+            return false;
+        }
+
+        return $this->container->make(\Ernestdefoe\Gatehouse\Standing::class)->locksOut($user);
     }
 
     /** A welcome that keeps failing is tried this many times, then left alone. */
