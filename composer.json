@@ -54,7 +54,9 @@
                 "color": "#fff"
             },
             "optional-dependencies": [
-                "ernestdefoe/gatehouse"
+                "ernestdefoe/gatehouse",
+                "flarum/messages",
+                "ernestdefoe/parley"
             ]
         }
     },
