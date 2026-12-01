@@ -4,10 +4,10 @@
  * Greeter — welcome every new member, once they are actually in.
  */
 
-use Ernestdefoe\Greeter\Api\TestController;
-use Ernestdefoe\Greeter\Api\WelcomeThrottler;
-use Ernestdefoe\Greeter\Console\RetryWelcomesCommand;
-use Ernestdefoe\Greeter\Listener\QueueWelcome;
+use ErnestDefoe\Greeter\Api\TestController;
+use ErnestDefoe\Greeter\Api\WelcomeThrottler;
+use ErnestDefoe\Greeter\Console\RetryWelcomesCommand;
+use ErnestDefoe\Greeter\Listener\QueueWelcome;
 use Flarum\Extend;
 use Flarum\User\Event\Activated;
 use Flarum\User\Event\Registered;
@@ -45,9 +45,9 @@ $extenders = [
  * 🚨 Only when Gatehouse is installed: naming an event class that is not there
  * is a fatal at boot for the whole forum, not a skipped listener.
  */
-if (class_exists(\Ernestdefoe\Gatehouse\Event\Approved::class)) {
+if (class_exists(\ErnestDefoe\Gatehouse\Event\Approved::class)) {
     $extenders[] = (new Extend\Event())
-        ->listen(\Ernestdefoe\Gatehouse\Event\Approved::class, QueueWelcome::class);
+        ->listen(\ErnestDefoe\Gatehouse\Event\Approved::class, QueueWelcome::class);
 }
 
 return $extenders;

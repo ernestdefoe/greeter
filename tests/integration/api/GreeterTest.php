@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Greeter\Tests\integration\api;
+namespace ErnestDefoe\Greeter\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Greeter\Console\RetryWelcomesCommand;
-use Ernestdefoe\Greeter\Greeter;
+use ErnestDefoe\Greeter\Console\RetryWelcomesCommand;
+use ErnestDefoe\Greeter\Greeter;
 use Flarum\Api\Client as ApiClient;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

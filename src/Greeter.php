@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Greeter;
+namespace ErnestDefoe\Greeter;
 
 use Carbon\Carbon;
 use Flarum\Api\Client as ApiClient;
@@ -79,11 +79,11 @@ class Greeter
      */
     private function heldByGatehouse(User $user): bool
     {
-        if (! $this->extensions->isEnabled('ernestdefoe-gatehouse') || ! class_exists(\Ernestdefoe\Gatehouse\Standing::class)) {
+        if (! $this->extensions->isEnabled('ernestdefoe-gatehouse') || ! class_exists(\ErnestDefoe\Gatehouse\Standing::class)) {
             return false;
         }
 
-        return $this->container->make(\Ernestdefoe\Gatehouse\Standing::class)->locksOut($user);
+        return $this->container->make(\ErnestDefoe\Gatehouse\Standing::class)->locksOut($user);
     }
 
     /** A welcome that keeps failing is tried this many times, then left alone. */
@@ -254,7 +254,7 @@ class Greeter
 
         try {
             if ($system === 'parley') {
-                $conversations = $this->container->make(\Ernestdefoe\Parley\Conversations::class);
+                $conversations = $this->container->make(\ErnestDefoe\Parley\Conversations::class);
                 $conversation = $conversations->pair($sender, $user);
                 $conversations->send($conversation, $sender, 'text', $body);
             } else {

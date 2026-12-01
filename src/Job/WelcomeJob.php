@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Greeter\Job;
+namespace ErnestDefoe\Greeter\Job;
 
-use Ernestdefoe\Greeter\Greeter;
+use ErnestDefoe\Greeter\Greeter;
 use Flarum\Queue\AbstractJob;
 use Flarum\User\User;
 

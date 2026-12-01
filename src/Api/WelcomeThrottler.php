@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Greeter\Api;
+namespace ErnestDefoe\Greeter\Api;
 
-use Ernestdefoe\Greeter\Greeter;
+use ErnestDefoe\Greeter\Greeter;
 use Flarum\Http\RequestUtil;
 use Psr\Http\Message\ServerRequestInterface;
 

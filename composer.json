@@ -27,7 +27,8 @@
         "flarum/core": "^2.0"
     },
     "conflict": {
-        "ernestdefoe/gatehouse": "<1.5"
+        "ernestdefoe/parley": "<1.11.2",
+        "ernestdefoe/gatehouse": "<1.5.2"
     },
     "suggest": {
         "flarum/messages": "Sends the welcome as one of Flarum's private messages.",
@@ -36,12 +37,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Greeter\\": "src/"
-        }
+            "ErnestDefoe\\Greeter\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Greeter\\Tests\\": "tests/"
+            "ErnestDefoe\\Greeter\\Tests\\": "tests/"
         }
     },
     "extra": {

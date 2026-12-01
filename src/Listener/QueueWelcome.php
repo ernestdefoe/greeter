@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Greeter\Listener;
+namespace ErnestDefoe\Greeter\Listener;
 
-use Ernestdefoe\Greeter\Greeter;
-use Ernestdefoe\Greeter\Job\WelcomeJob;
+use ErnestDefoe\Greeter\Greeter;
+use ErnestDefoe\Greeter\Job\WelcomeJob;
 use Illuminate\Contracts\Queue\Queue;
 
 /**

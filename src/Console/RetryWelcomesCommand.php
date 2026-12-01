@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Greeter\Console;
+namespace ErnestDefoe\Greeter\Console;
 
 use Carbon\Carbon;
-use Ernestdefoe\Greeter\Greeter;
-use Ernestdefoe\Greeter\Job\WelcomeJob;
+use ErnestDefoe\Greeter\Greeter;
+use ErnestDefoe\Greeter\Job\WelcomeJob;
 use Flarum\Console\AbstractCommand;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\User\User;
